@@ -32,4 +32,4 @@ i. Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breyti
 i. Útskýrðu færibreyturnar og gildin í map fallinu. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255?
 analogWrite(9, map(sensorValue, 0, 1023, 0, 255));
 
-**Svar:** því að 0 þýðir að það er alltaf slökkt á og 255 þýðir að það sé alltaf á. 
+**Svar:** því að 0 þýðir að það er alltaf slökkt á og 255 þýðir að það sé alltaf á eða kveikt.  
