@@ -9,8 +9,7 @@ Svar: pinni 2 er tengdur í jörð af því að hann er ingangur
 
 iii.	Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.
 
-Svar:
-
+Svar: [iii Code lýsa stöðugt](https://github.com/ottarorri/verk/blob/master/verk%205/pushbutton_digital_input_1.ino)
 
 ## 5.2 Potentiometer (Analog Input)
 i.	Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
