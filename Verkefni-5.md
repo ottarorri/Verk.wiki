@@ -25,7 +25,7 @@ ii.	Hvað gerist ef við tengjum digital skynjara við analog pinna?
 
 i. Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?
 
-**Svar:**
+**Svar:** serial.begin (9600) er skipun sem þú gefur Arduino til að hefja raðsamskipti. 9600 bitar á sekúndu er venjulegt fyrir Arduino og er fullkomlega nóg fyrir flesta notendur, en þú gætir breytt því í aðra hraða til dæmis ef þú breytir Serial.begin í (57600) þá myndiru stilla Arduino til að senda á 57600 bita á sekúndu. Þú þarft að stilla hvaða hugbúnað sem þú notar á tölvuna þína (eins og raðskjárinn á Arduino IDE) á sama hraða til að sjá gögnin sem send eru.
 
 ## 5.4 Photorestistor (Analog Input)
 
