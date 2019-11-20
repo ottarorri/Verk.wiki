@@ -9,7 +9,7 @@ ii. Afhverju þarf pinni 2 að vera tengdur við jörð?
 
 iii.	Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.
 
-**Svar:** Breytir Buttonstate frá HIGH yfir í LOW. [iii Code lýsa stöðugt](https://github.com/ottarorri/verk/blob/master/verk%205/pushbutton_digital_input_1.ino)
+**Svar:** Breytir Buttonstate frá HIGH yfir í LOW. [iii Code fyrir LED að lýsa stöðugt](https://github.com/ottarorri/verk/blob/master/verk%205/pushbutton_digital_input_1.ino)
 
 ## 5.2 Potentiometer (Analog Input)
 i.	Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
