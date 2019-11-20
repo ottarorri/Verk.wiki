@@ -1,7 +1,7 @@
 ## 5.1 Pushbutton (Digital Input)
 i. Hverju myndi það breyta ef við myndum tengja viðnám í 5V í staðinn fyrir jörð (GND)?
 
-Svar: :þÁ er enginn jörð tengd við peruna og þá er ekki hlgt að kveikja á henni
+Svar: :Þá er enginn jörð tengd við peruna og þá er ekki hlgt að kveikja á henni
 
 ii. Afhverju þarf pinni 2 að vera tengdur við jörð?
 
