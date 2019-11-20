@@ -14,11 +14,11 @@ iii.	Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á 
 ## 5.2 Potentiometer (Analog Input)
 i.	Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
 
-**Svar:**
+**Svar:** Analog to Digital Converter (ADC) er mjög gagnlegur hlutur sem breytir analog spennu á pinna í stafrænt númer. ADC geta verið mjög mismunandi milli örstýringar. ADC á Arduino er 10 bita ADC sem þýðir að það getur greint 1.024 (2 ^ 10) stök analog stig.
 
 ii.	Hvað gerist ef við tengjum digital skynjara við analog pinna?
 
-**Svar:**
+**Svar:** maður mun líklegast sjá ADC gildi mjög nálægt 1023 (eða 5V sem er binary 1) eða mjög nálægt 0 (eða 0V sem er binary 0).
 
 
 ## 5.3 Using the Serial Monitor
